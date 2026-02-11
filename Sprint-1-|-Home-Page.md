@@ -1,5 +1,5 @@
 # HouseHub – Sprint 1 (Home Page)
-
+Rough Competition date Feb 22nd) If we dont no worries 
 ## Sprint 1 Goal
 Deliver a fully functional **Home Dashboard** with:
 
