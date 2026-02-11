@@ -4,7 +4,7 @@ Living with roommates can be challenging -- managing chores, payments, personal 
 
 ## Pages 
 ### Home Page 
-First page a client will view. This page consist of 5 different "Functions" (Think apps from an apple CarPlay). The functions will consist of a calendar/notes, chores, finances, availability, and a setting menu. Each of these "functions" will direct users to a different page where further information about that function reside. On the home page, the calendar/notes should be updated and readable from strictly the home page. 
+First page a client will view. This page consist of 6 different "Functions" (Think apps from an apple CarPlay). The functions will consist of a calendar/notes, chores, finances, availability, reserve a room, and a setting menu. Each of these "functions" will direct users to a different page where further information about that function reside. On the home page, the calendar/notes should be updated and readable from strictly the home page. 
 
 ### Calendar 
 
@@ -21,6 +21,10 @@ This page will serve as a place to see payments. This page will show household p
 ### Availability 
 
 This page should show you a table looking diagram with the rows being labeled with times, the columns being labeled with roomate names. This diagram will show _yellow_ to indicate roomate SHOULD not be home, _red_ to indicate roomate will NOT be home, and _green_ to indicate roomate WILL be home. Within this page, there should be an option to edit availability. This will take user to a form in which they can lay out availability. They can either toggle repeat weekly, which repeats the availability for every week, and if not, the availability will only be accounted for with days they select. 
+
+### Reserve a room 
+
+This page allows user to reserve a room. Same design as the availability, however now the columns are represented by rooms within the house. Once a room is "reserved" it should be highlighted RED within the table, and if you click onto it, should prompt a window which indicates WHO reserved the room, and WHY the room is reserved. 
 
 ### Settings 
 
