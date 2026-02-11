@@ -1,6 +1,6 @@
-# 🏠 HouseHub – Sprint 1 (Home Page)
+# HouseHub – Sprint 1 (Home Page)
 
-## 🎯 Sprint 1 Goal
+## Sprint 1 Goal
 Deliver a fully functional **Home Dashboard** with:
 
 - 6 clickable app tiles  
@@ -11,18 +11,18 @@ Deliver a fully functional **Home Dashboard** with:
 
 ---
 
-# 👥 Team Structure (6 Developers)
+# Team Structure (6 Developers)
 
 - 3 Frontend Developers  
 - 3 Backend Developers  
 
 ---
 
-# 🟦 Frontend Team Tasks
+# Frontend Team Tasks
 
 ---
 
-## 👨‍🎨 Frontend Dev 1 – Layout & UI System
+## Frontend Dev 1 – Layout & UI System - <Name>
 
 ### Responsibilities:
 Home Page Structure + Design System
@@ -47,7 +47,7 @@ Home Page Structure + Design System
 
 ---
 
-## 👨‍💻 Frontend Dev 2 – Routing & Navigation
+## Frontend Dev 2 – Routing & Navigation - <Name>
 
 ### Responsibilities:
 Navigation + Page Structure
@@ -72,7 +72,7 @@ Navigation + Page Structure
 
 ---
 
-## 👨‍💻 Frontend Dev 3 – Calendar Preview Logic
+## Frontend Dev 3 – Calendar Preview Logic - <Name>
 
 ### Responsibilities:
 Data Fetching + Filtering + Rendering
@@ -95,11 +95,11 @@ Data Fetching + Filtering + Rendering
 
 ---
 
-# 🟩 Backend Team Tasks
+# Backend Team Tasks
 
 ---
 
-## 🧠 Backend Dev 1 – Event Model & Database
+## Backend Dev 1 – Event Model & Database <Name>
 
 ### Responsibilities:
 Data Modeling
@@ -123,7 +123,7 @@ Data Modeling
 
 ---
 
-## ⚙️ Backend Dev 2 – API Development
+## Backend Dev 2 – API Development - <Name>
 
 ### Responsibilities:
 Event API Endpoints
@@ -142,7 +142,7 @@ Event API Endpoints
 
 ---
 
-## 🔐 Backend Dev 3 – Server Infrastructure & Architecture
+##  Backend Dev 3 – Server Infrastructure & Architecture - <Name>
 
 ### Responsibilities:
 Server Setup + Stability
@@ -164,7 +164,7 @@ Server Setup + Stability
 
 ---
 
-# 🔁 Collaboration Tasks (Entire Team)
+# Collaboration Tasks (Entire Team) 
 
 ## API Contract Meeting
 - Define exact JSON structure for events  
